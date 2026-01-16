@@ -1,0 +1,73 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Apex\\source\\repos\\ApexDriver\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB3C404-3550-4BAC-AC23-59FE0636BDE8}|assvd_user\\assvd_user.vcxproj|C:\\Users\\Apex\\source\\repos\\ApexDriver\\assvd_user\\assvd_user.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9AB3C404-3550-4BAC-AC23-59FE0636BDE8}|assvd_user\\assvd_user.vcxproj|solutionrelative:assvd_user\\assvd_user.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB3C404-3550-4BAC-AC23-59FE0636BDE8}|assvd_user\\assvd_user.vcxproj|C:\\Users\\Apex\\source\\repos\\ApexDriver\\assvd_user\\token_stealing.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{9AB3C404-3550-4BAC-AC23-59FE0636BDE8}|assvd_user\\assvd_user.vcxproj|solutionrelative:assvd_user\\token_stealing.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4FF6810-837F-0205-28C0-F8AE8B47CFD3}|ApexDriver\\ApexDriver.vcxproj|C:\\Users\\Apex\\source\\repos\\ApexDriver\\ApexDriver\\ApexDriver.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F4FF6810-837F-0205-28C0-F8AE8B47CFD3}|ApexDriver\\ApexDriver.vcxproj|solutionrelative:ApexDriver\\ApexDriver.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "token_stealing.asm",
+              "DocumentMoniker": "C:\\Users\\Apex\\source\\repos\\ApexDriver\\assvd_user\\token_stealing.asm",
+              "RelativeDocumentMoniker": "assvd_user\\token_stealing.asm",
+              "ToolTip": "C:\\Users\\Apex\\source\\repos\\ApexDriver\\assvd_user\\token_stealing.asm",
+              "RelativeToolTip": "assvd_user\\token_stealing.asm",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-01-13T20:36:55.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "assvd_user.cpp",
+              "DocumentMoniker": "C:\\Users\\Apex\\source\\repos\\ApexDriver\\assvd_user\\assvd_user.cpp",
+              "RelativeDocumentMoniker": "assvd_user\\assvd_user.cpp",
+              "ToolTip": "C:\\Users\\Apex\\source\\repos\\ApexDriver\\assvd_user\\assvd_user.cpp*",
+              "RelativeToolTip": "assvd_user\\assvd_user.cpp*",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAYwHkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-09T21:51:33.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApexDriver.c",
+              "DocumentMoniker": "C:\\Users\\Apex\\source\\repos\\ApexDriver\\ApexDriver\\ApexDriver.c",
+              "RelativeDocumentMoniker": "ApexDriver\\ApexDriver.c",
+              "ToolTip": "C:\\Users\\Apex\\source\\repos\\ApexDriver\\ApexDriver\\ApexDriver.c",
+              "RelativeToolTip": "ApexDriver\\ApexDriver.c",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAADsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-12-29T15:05:35.668Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
